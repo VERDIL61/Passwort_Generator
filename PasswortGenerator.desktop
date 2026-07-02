@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Name=Passwort Generator
+Comment=Mein sicherer Passwort-Generator
+Exec=/home/verdil/Dokumente/Programmieren_Daheim/Python/dist/Passwort_Generator
+Icon=/home/verdil/Dokumente/Programmieren_Daheim/Python/password.png
+Terminal=false
+Type=Application
+Categories=Utility;
